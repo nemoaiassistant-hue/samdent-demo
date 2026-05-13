@@ -339,7 +339,7 @@
 
     <!-- Demo Banner -->
     <div class="demo-banner">
-        ✨ <span>DEMO</span> — Live chatbot demo for Samdent Boutique by <span>Cloud Hak</span> ✨
+        ✨ <span>DEMO</span> — Live chatbot demo för Samdent Tandläkarklinik by <span>Cloud Hak</span> ✨
     </div>
 
     <!-- Site Screenshot -->
@@ -365,7 +365,7 @@
         <div class="tg-messages" id="chatMessages">
             <div class="tg-date-sep"><span>Today</span></div>
             <div class="tg-msg bot">
-                Welcome to Samdent Boutique! 👋<span class="time">now</span>
+                Välkommen till Samdent Tandläkarklinik! 👋<span class="time">now</span>
                 <br>Hur kan jag hjälpa dig idag?
             </div>
         </div>
@@ -549,13 +549,13 @@
                     body: JSON.stringify({ messages })
                 });
                 const data = await res.json();
-                const reply = data.response || "I'm sorry, I couldn't process that. Please call us on 01293 428342.";
+                const reply = data.response || "Tyvärr kunde jag inte hantera det. Ring oss gärna på 08-123 456 78.";
                 hideTyping();
                 addMessage(reply, 'bot');
                 messages.push({ role: 'assistant', content: reply });
             } catch (err) {
                 hideTyping();
-                addMessage("I'm having trouble connecting. Please call us on 01293 428342.", 'bot');
+                addMessage("Anslutningen misslyckades. Ring oss gärna på 08-123 456 78.", 'bot');
             }
         }
 
